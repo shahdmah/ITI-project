@@ -1,0 +1,146 @@
+
+.custom-navbar {
+  padding: 1.2rem 2rem; 
+  font-size: 1.1rem;    
+  background-color: #000; 
+}
+
+.logo-text {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #ff4081 !important;
+}
+
+.custom-navbar .nav .nav-link.btn-outline-pink,
+.welcome-text {
+  padding: 8px 18px;     
+  font-size: 1.05rem;    
+  border-radius: 8px; 
+  transition: 0.3s ease;
+}
+
+.btn-pink {
+  background-color: deeppink;
+  color: white;
+  border: none;
+  transition: 0.3s ease;
+  border-radius: 8px; 
+}
+
+.btn-pink:hover {
+  background-color: hotpink;
+  color: white;
+}
+
+.btn-outline-pink {
+  border: 2px solid deeppink;
+  color: deeppink !important;
+  background: transparent;
+  margin-left: 16px; 
+  font-weight: 500;
+  text-decoration: none;
+  border-radius: 8px; 
+}
+
+.btn-outline-pink:hover {
+  background-color: deeppink;
+  color: white !important;
+}
+
+.welcome-text {
+  color: deeppink !important;
+  font-weight: bold;
+  border-radius: 8px; 
+  padding: 8px 18px; 
+  background: transparent;
+  transition: 0.3s ease;
+  margin-left: 16px; 
+}
+
+.welcome-text:hover {
+  background-color: deeppink;
+  color: white !important;
+}
+
+.welcome-first {
+  order: -1;
+  margin-right: 20px; 
+}
+
+.cart-link { 
+  position: relative; 
+  display: inline-flex; 
+  align-items: center; 
+}
+
+.cart-badge-custom {
+  position: absolute;
+  top: -10px;   
+  right: -12px;
+  background: deeppink;
+  color: #fff !important;
+  min-width: 22px; 
+  height: 22px;    
+  padding: 0 6px;
+  border-radius: 999px; 
+  font-size: 13px; 
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}
+
+
+@media (max-width: 992px) {
+  .custom-navbar {
+    padding: 1rem 1.5rem;
+    font-size: 1rem;
+  }
+
+  .logo-text {
+    font-size: 1.8rem;
+  }
+
+  .custom-navbar .nav .nav-link.btn-outline-pink,
+  .welcome-text {
+    padding: 6px 12px;
+    font-size: 0.95rem;
+    margin-left: 12px; 
+    border-radius: 8px; 
+  }
+
+  .cart-badge-custom {
+    min-width: 20px;
+    height: 20px;
+    font-size: 12px;
+    top: -8px;
+    right: -10px;
+  }
+}
+
+@media (max-width: 576px) {
+  .custom-navbar {
+    padding: 0.8rem 1rem;
+  }
+
+  .logo-text {
+    font-size: 1.5rem;
+  }
+
+  .custom-navbar .nav .nav-link.btn-outline-pink,
+  .welcome-text {
+    padding: 5px 10px;
+    font-size: 0.9rem;
+    margin-left: 8px;
+    border-radius: 8px; 
+  }
+
+  .cart-badge-custom {
+    min-width: 18px;
+    height: 18px;
+    font-size: 11px;
+    top: -6px;
+    right: -8px;
+  }
+}

@@ -1,0 +1,36 @@
+.footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: #000; 
+  color: #fff;
+  display: flex;
+  justify-content: center; 
+  align-items: center;
+  padding: 10px 30px;
+  z-index: 1000;
+}
+
+.footer p {
+  margin: 0;
+  text-align: center;
+  flex: 1; 
+}
+
+.footer-arrow {
+  position: absolute;
+  right: 30px; 
+  background: #ff007f;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 50%;
+  font-size: 18px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.footer-arrow:hover {
+  background: #d6006a;
+}
